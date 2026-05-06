@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>First_Touch_Source__c</fullName>
+    <label>First Touch Source</label>
+    <type>Text</type>
+    <length>255</length>
+    <required>false</required>
+    <unique>false</unique>
+    <description>Locked after creation by LC-02 Before-Save Flow. Source of truth for first-touch attribution. Populated from LeadSource + Lead_Source_Detail__c at creation. Never overwritten.</description>
+    <inlineHelpText>Read-only. Auto-populated at lead creation. Never overwritten. First-touch attribution field.</inlineHelpText>
+</CustomField>

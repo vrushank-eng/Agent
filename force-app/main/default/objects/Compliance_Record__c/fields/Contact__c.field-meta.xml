@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact__c</fullName>
+    <label>Pilot</label>
+    <type>Lookup</type>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Compliance Records</relationshipLabel>
+    <relationshipName>Compliance_Records</relationshipName>
+    <required>true</required>
+    <description>The pilot Contact this compliance record belongs to.</description>
+    <inlineHelpText>The pilot Contact this compliance record belongs to.</inlineHelpText>
+</CustomField>

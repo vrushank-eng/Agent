@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Campus</label>
+    <pluralLabel>Campuses</pluralLabel>
+    <nameField>
+        <label>Campus Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <description>Represents a physical campus location for the flight training school. Used in lead routing, program assignment, and regional reporting.</description>
+</CustomObject>

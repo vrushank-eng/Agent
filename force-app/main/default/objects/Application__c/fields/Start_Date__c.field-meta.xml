@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Start_Date__c</fullName>
+    <label>Start Date</label>
+    <type>Date</type>
+    <required>false</required>
+    <description>Expected or confirmed training start date. Populated by admissions team upon enrollment confirmation.</description>
+    <inlineHelpText>Expected or confirmed training start date.</inlineHelpText>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Source_Detail__c</fullName>
+    <label>Lead Source Detail</label>
+    <type>Text</type>
+    <length>255</length>
+    <required>false</required>
+    <unique>false</unique>
+    <description>Granular source detail — e.g. agency name, ad set name, or referral partner. Supplements standard LeadSource. Used in agency performance reporting.</description>
+    <inlineHelpText>Granular source detail — e.g. agency name, ad set name, or referral partner. Populated from UTM Content or manually.</inlineHelpText>
+</CustomField>

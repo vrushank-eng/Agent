@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Program_Type__c</fullName>
+    <label>Program Type</label>
+    <type>Picklist</type>
+    <required>true</required>
+    <description>Category of training program. Drives lead assignment rule logic in RA-01.</description>
+    <inlineHelpText>Category of training program. Used to segment pipeline and assign leads.</inlineHelpText>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Certification</fullName><default>false</default><label>Certification</label></value>
+            <value><fullName>Rating</fullName><default>false</default><label>Rating</label></value>
+            <value><fullName>Recreational</fullName><default>false</default><label>Recreational</label></value>
+            <value><fullName>Instructor</fullName><default>false</default><label>Instructor</label></value>
+            <value><fullName>Discovery</fullName><default>false</default><label>Discovery</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

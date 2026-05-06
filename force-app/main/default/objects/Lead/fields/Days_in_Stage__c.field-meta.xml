@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Days_in_Stage__c</fullName>
+    <label>Days in Stage</label>
+    <type>Formula</type>
+    <formula>TODAY() - Stage_Entry_Date__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <returnType>Number</returnType>
+    <precision>18</precision>
+    <scale>0</scale>
+    <description>Formula field: TODAY() - Stage_Entry_Date__c. Used to flag SLA breaches in reports and escalation flows.</description>
+    <inlineHelpText>Calculated. Number of days this lead has been in the current stage.</inlineHelpText>
+</CustomField>

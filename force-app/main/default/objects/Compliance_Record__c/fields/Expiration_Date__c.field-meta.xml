@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expiration_Date__c</fullName>
+    <label>Expiration Date</label>
+    <type>Date</type>
+    <required>false</required>
+    <description>Date document expires. Used by CD-03 Scheduled Flow to send alerts 30 days before expiry.</description>
+    <inlineHelpText>Date this compliance document expires. Alerts sent 30 days before this date.</inlineHelpText>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Certification Milestone</label>
+    <pluralLabel>Certification Milestones</pluralLabel>
+    <nameField>
+        <label>Milestone Name</label>
+        <type>AutoNumber</type>
+        <displayFormat>CERT-{0000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <description>Tracks FAA training milestones per pilot. Feeds compliance visibility and certification progress reporting.</description>
+</CustomObject>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Campus__c</fullName>
+    <label>Campus</label>
+    <type>Lookup</type>
+    <referenceTo>Campus__c</referenceTo>
+    <relationshipLabel>Leads</relationshipLabel>
+    <relationshipName>Leads</relationshipName>
+    <required>false</required>
+    <description>Lookup to Campus__c. Captured on Web-to-Lead form. Drives assignment rules and reporting segmentation.</description>
+    <inlineHelpText>The campus location this prospect is associated with. Used for routing and reporting.</inlineHelpText>
+</CustomField>

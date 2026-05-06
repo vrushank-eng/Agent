@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Submitted_By__c</fullName>
+    <label>Submitted By</label>
+    <type>Lookup</type>
+    <referenceTo>User</referenceTo>
+    <relationshipLabel>Submitted Compliance Records</relationshipLabel>
+    <relationshipName>Submitted_Compliance_Records</relationshipName>
+    <required>false</required>
+    <description>User who submitted this record. Auto-populated by CD-02 Approval Process.</description>
+    <inlineHelpText>The user who submitted this compliance record for review.</inlineHelpText>
+</CustomField>

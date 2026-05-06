@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Duration_Weeks__c</fullName>
+    <label>Duration (Weeks)</label>
+    <type>Number</type>
+    <precision>18</precision>
+    <scale>0</scale>
+    <required>false</required>
+    <unique>false</unique>
+    <description>Estimated duration of the program in weeks. Informational field used in prospect communications.</description>
+    <inlineHelpText>Estimated duration of the program in weeks.</inlineHelpText>
+</CustomField>

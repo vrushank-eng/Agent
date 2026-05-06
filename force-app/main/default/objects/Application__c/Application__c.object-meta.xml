@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Application</label>
+    <pluralLabel>Applications</pluralLabel>
+    <nameField>
+        <label>Application Name</label>
+        <type>AutoNumber</type>
+        <displayFormat>APP-{0000}</displayFormat>
+        <startingNumber>1</startingNumber>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <description>Tracks a pilot applicant's formal enrolment application from submission through to deposit paid and start date confirmed.</description>
+</CustomObject>

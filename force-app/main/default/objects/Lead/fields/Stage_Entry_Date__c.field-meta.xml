@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage_Entry_Date__c</fullName>
+    <label>Stage Entry Date</label>
+    <type>Date</type>
+    <required>false</required>
+    <description>Set by PL-02 Before-Save Flow on every stage change. Used to calculate Days in Stage for SLA monitoring.</description>
+    <inlineHelpText>Auto-populated date when the prospect entered the current stage. Do not edit manually.</inlineHelpText>
+</CustomField>

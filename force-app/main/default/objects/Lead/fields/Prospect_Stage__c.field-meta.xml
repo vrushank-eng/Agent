@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prospect_Stage__c</fullName>
+    <label>Prospect Stage</label>
+    <type>Picklist</type>
+    <required>true</required>
+    <description>Current stage in the enrollment pipeline. Stage progression enforced by PL-03 Validation Flow. Stage entry date stamped by PL-02 Flow.</description>
+    <inlineHelpText>Current stage of this prospect in the enrollment pipeline. Advancing stages is subject to entry criteria validation.</inlineHelpText>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Inquiry</fullName><default>true</default><label>Inquiry</label></value>
+            <value><fullName>Discovery Call Scheduled</fullName><default>false</default><label>Discovery Call Scheduled</label></value>
+            <value><fullName>Discovery Call Completed</fullName><default>false</default><label>Discovery Call Completed</label></value>
+            <value><fullName>Intro Session</fullName><default>false</default><label>Intro Session</label></value>
+            <value><fullName>Application Submitted</fullName><default>false</default><label>Application Submitted</label></value>
+            <value><fullName>Certification Status Check</fullName><default>false</default><label>Certification Status Check</label></value>
+            <value><fullName>Enrolled</fullName><default>false</default><label>Enrolled</label></value>
+            <value><fullName>Started</fullName><default>false</default><label>Started</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

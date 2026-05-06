@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Campus__c</fullName>
+    <label>Campus</label>
+    <type>Lookup</type>
+    <referenceTo>Campus__c</referenceTo>
+    <relationshipLabel>Programs</relationshipLabel>
+    <relationshipName>Programs</relationshipName>
+    <required>true</required>
+    <description>The campus that delivers this program. Required for routing rules to function correctly.</description>
+    <inlineHelpText>The campus that delivers this program.</inlineHelpText>
+</CustomField>

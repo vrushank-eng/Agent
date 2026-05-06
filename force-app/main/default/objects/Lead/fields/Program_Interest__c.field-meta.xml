@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Program_Interest__c</fullName>
+    <label>Program Interest</label>
+    <type>Picklist</type>
+    <required>false</required>
+    <description>The training program the prospect expressed interest in. Captured on Web-to-Lead form. Used in assignment rules and pipeline segmentation.</description>
+    <inlineHelpText>The training program the prospect expressed interest in at time of inquiry.</inlineHelpText>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Private Pilot License</fullName><default>false</default><label>Private Pilot License</label></value>
+            <value><fullName>Instrument Rating</fullName><default>false</default><label>Instrument Rating</label></value>
+            <value><fullName>Commercial Pilot</fullName><default>false</default><label>Commercial Pilot</label></value>
+            <value><fullName>Multi-Engine Rating</fullName><default>false</default><label>Multi-Engine Rating</label></value>
+            <value><fullName>Flight Instructor</fullName><default>false</default><label>Flight Instructor</label></value>
+            <value><fullName>Discovery Flight</fullName><default>false</default><label>Discovery Flight</label></value>
+            <value><fullName>Other</fullName><default>false</default><label>Other</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact__c</fullName>
+    <label>Applicant</label>
+    <type>Lookup</type>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Applications</relationshipLabel>
+    <relationshipName>Applications</relationshipName>
+    <required>true</required>
+    <description>The Contact record of the pilot applicant. Must be a converted Lead.</description>
+    <inlineHelpText>The pilot Contact this application belongs to. Must be a converted Lead.</inlineHelpText>
+</CustomField>
