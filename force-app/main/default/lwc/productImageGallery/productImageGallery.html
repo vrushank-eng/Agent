@@ -1,0 +1,132 @@
+<template>
+    <lightning-card title={cardTitle} icon-name="standard:product">
+
+        <!-- Loading state -->
+        <template if:true={isLoading}>
+            <div class="loading-container">
+                <lightning-spinner alternative-text="Loading images..." size="medium"></lightning-spinner>
+            </div>
+        </template>
+
+        <!-- Error state -->
+        <template if:true={error}>
+            <div class="error-container">
+                <lightning-icon icon-name="utility:error" variant="error" size="small"></lightning-icon>
+                <p class="error-text">{error}</p>
+            </div>
+        </template>
+
+        <!-- Empty state -->
+        <template if:true={isEmpty}>
+            <div class="empty-container">
+                <lightning-icon icon-name="utility:image" size="large" class="empty-icon"></lightning-icon>
+                <p class="empty-title">No product images</p>
+                <p class="empty-subtitle">Upload images as files on this record to display them here.</p>
+            </div>
+        </template>
+
+        <!-- Gallery -->
+        <template if:true={hasImages}>
+            <div class="gallery-wrapper">
+
+                <!-- Main image display -->
+                <div class="main-image-container" style={mainImageStyle} onclick={handleMainImageClick} title="Click to enlarge">
+                    <img
+                        src={activeImage.url}
+                        alt={activeImage.title}
+                        class="main-image"
+                        loading="lazy"
+                    />
+                    <div class="zoom-hint">
+                        <lightning-icon icon-name="utility:zoomin" size="x-small"></lightning-icon>
+                        <span>Click to enlarge</span>
+                    </div>
+                </div>
+
+                <!-- Thumbnail strip -->
+                <template if:true={hasImages}>
+                    <div class="thumbnail-strip">
+                        <template for:each={images} for:item="img">
+                            <div
+                                key={img.id}
+                                class={img.thumbnailClass}
+                                data-index={img.index}
+                                onclick={handleThumbnailClick}
+                                title={img.title}
+                            >
+                                <img
+                                    src={img.url}
+                                    alt={img.title}
+                                    class="thumbnail-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+            </div>
+        </template>
+
+    </lightning-card>
+
+    <!-- Lightbox overlay -->
+    <template if:true={lightboxOpen}>
+        <div class={lightboxClass} onclick={handleOverlayClick} role="dialog" aria-modal="true" aria-label="Image viewer">
+
+            <div class="lightbox-content">
+
+                <!-- Close button -->
+                <button class="lightbox-close" onclick={handleLightboxClose} aria-label="Close image viewer">
+                    <lightning-icon icon-name="utility:close" size="small" alternative-text="Close"></lightning-icon>
+                </button>
+
+                <!-- Image counter -->
+                <div class="lightbox-counter">{imageCount}</div>
+
+                <!-- Prev arrow -->
+                <template if:true={hasPrev}>
+                    <button class="lightbox-nav lightbox-prev" onclick={handlePrev} aria-label="Previous image">
+                        <lightning-icon icon-name="utility:chevronleft" size="medium" alternative-text="Previous"></lightning-icon>
+                    </button>
+                </template>
+
+                <!-- Full size image -->
+                <div class="lightbox-image-wrapper">
+                    <img
+                        src={currentImage.url}
+                        alt={currentImage.title}
+                        class="lightbox-image"
+                    />
+                </div>
+
+                <!-- Next arrow -->
+                <template if:true={hasNext}>
+                    <button class="lightbox-nav lightbox-next" onclick={handleNext} aria-label="Next image">
+                        <lightning-icon icon-name="utility:chevronright" size="medium" alternative-text="Next"></lightning-icon>
+                    </button>
+                </template>
+
+                <!-- Caption -->
+                <div class="lightbox-caption">
+                    <p class="lightbox-title">{currentImage.title}</p>
+                </div>
+
+                <!-- Dot navigation -->
+                <div class="lightbox-dots">
+                    <template for:each={images} for:item="img">
+                        <button
+                            key={img.id}
+                            class={img.thumbnailClass}
+                            data-index={img.index}
+                            onclick={handleThumbnailDotClick}
+                            aria-label={img.title}
+                        ></button>
+                    </template>
+                </div>
+
+            </div>
+        </div>
+    </template>
+
+</template>
